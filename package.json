@@ -47,6 +47,9 @@
     "vitest": "5.1.2"
   },
   "overrides": {
-    "file-type": "21.3.2"
+    "file-type": "21.3.2",
+    "nodemon": {
+      "minimatch": "11.0.10"
+    }
   }
 }
